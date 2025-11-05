@@ -1,0 +1,129 @@
+a {
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.basket-wrapper {
+  margin-top: 0;
+  margin-bottom: 2rem;
+  background: #fff;
+  border-radius: 4px;
+  padding: 2rem;
+}
+
+h1 {
+  border-bottom: 1px solid #ededed;
+  padding: 0.2rem 0 1.4rem 0;
+  margin: 0 0 1.8rem 0;
+  font-size: 1.786em;
+  color: #181818;
+  font-weight: bold;
+}
+
+.basket_table__wrapper {
+  overflow-x: auto;
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid #efefef;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+#basket_table {
+  min-width: 100%;
+  border-collapse: collapse;
+  background-color: transparent;
+}
+
+#basket_table thead td {
+  padding: 0 10px 0 5px;
+  min-height: 39px;
+  background: #faf9f9;
+  border-bottom: 1px solid #efefef;
+  color: #5a5a5a;
+  font-size: 14px;
+  line-height: 39px;
+  font-weight: 600;
+}
+
+#basket_table tbody td {
+  padding: 15px;
+}
+
+.ordercart__wrapper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  
+  @media screen and (max-width: 600px) {
+    flex-direction: column;
+  }
+}
+
+.ordercart_coupon {
+  float: left;
+  width: 50%;
+  margin-bottom: 20px;
+
+  @media screen and (max-width: 600px) {
+    width: 100%;
+  }
+}
+
+#coupon {
+  margin: 5px 0;
+  width: 280px;
+  max-width: 100%;
+  height: 37px;
+  border: 1px solid #e2e2e2;
+  border-radius: 4px;
+  color: #000;
+  background: #faf9f9;
+  box-shadow: none;
+  text-align: left;
+  vertical-align: middle;
+  outline: none;
+  margin-right: 12px;
+}
+
+.color-button {
+  background: #d29b0a;
+  color: #fff;
+  border-radius: 4px;
+  padding: 10px;
+  display: inline-block;
+  text-transform: uppercase;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.color-button:hover {
+  background: #d2190b;
+}
+
+.sum {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 50%;
+  text-align: right;
+
+  @media screen and (max-width: 600px) {
+    text-align: left;
+    width: 100%;
+  }
+}
+
+.sum__text {
+  font-size: 18px;
+}
+
+hr {
+  background-color: #e4e6e8;
+  border: none;
+  height: 1px;
+  margin-bottom: 15px;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="basket-wrapper">
+    <h1>Моя корзина</h1>
+    <form name="basket_form" action="#" method="post" id="basket_form">
+      <div class="basket_table__wrapper">
+        <table id="basket_table">
+          <thead>
+            <tr>
+              <td colspan="2">Товары</td>
+              <td>Скидка</td>
+              <td>Цена</td>
+              <td>Количество</td>
+              <td>Сумма</td>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <img src="https://ustage-group.ru/upload/iblock/fc0/r69fiduygl86luvb0254wdyr2eej8ibw/tmp.%207034a31da686396a4066904091c1009b.png" width="88" height="88" alt="">
+              </td>
+              <td>
+                <a href="#">Активная акустическая система BEHRINGER PK108A, 2-х полосная, 240Вт, 20Гц - 20кГц, SPL 90дБ, MP3</a>
+              </td>
+              <td>0%</td>
+              <td>15 290 руб.</td>
+              <td>1 шт.</td>
+              <td>15 290 руб.</td>
+          </tbody>
+        </table>
+      </div>
+      <div class="ordercart__wrapper">
+        <div class="ordercart_coupon">
+          <span>Введите код купона для скидки:</span><br>
+          <input type="text" id="coupon" name="COUPON" value="">
+          <a class="color-button" href="#">Хорошо</a>
+        </div>
+
+        <div class="sum">
+          <div class="sum__text">Товаров на: <b>15 290 руб.</b></div>
+          <div class="sum__text">Итого: <b>15 290 руб.</b></div>
+        </div>
+      </div>
+      
+      <div style="clear:both;"></div>
+      <hr>
+      <button class="color-button" type="submit">Оформить заказ</button>
+    </form>
+  </div>
+</body>
+</html>
